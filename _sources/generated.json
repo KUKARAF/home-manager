@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-LxxFX1wp00lgiXH7sPKxiOlIaJJP1EfvUQesQyCUY/U=",
+            "sha256": "sha256-sef27xYP+Nsnleo0CGpPFHkJuqfcV3UoRe3TpSdrhjE=",
             "type": "url",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-x64"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-x64"
         },
-        "version": "v19.4.0"
+        "version": "v19.4.8"
     },
     "pastel": {
         "cargoLock": null,

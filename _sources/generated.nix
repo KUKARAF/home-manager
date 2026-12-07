@@ -40,10 +40,10 @@
   };
   omp = {
     pname = "omp";
-    version = "v19.4.0";
+    version = "v19.4.8";
     src = fetchurl {
-      url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-x64";
-      sha256 = "sha256-LxxFX1wp00lgiXH7sPKxiOlIaJJP1EfvUQesQyCUY/U=";
+      url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-x64";
+      sha256 = "sha256-sef27xYP+Nsnleo0CGpPFHkJuqfcV3UoRe3TpSdrhjE=";
     };
   };
   pastel = {
